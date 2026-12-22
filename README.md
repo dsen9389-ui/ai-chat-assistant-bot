@@ -1,20 +1,19 @@
-AI Chat Assistant Bot
+# AI Chat Assistant Bot
 
-Overview
-Instant AI powered conversations across Telegram groups with customizable prompts.
+Instant intelligent answers and multi turn AI conversations inside Telegram.
 
-Features
-- Answer questions with AI models
-- Support multiple models
-- Customizable system prompts
-- Persistent storage with SQLite
+## Features
+- OpenAI ChatGPT integration
+- Persistent conversation history using SQLite
+- Quick reply keyboard shortcuts
 
-Local Setup
-1. Clone the repository.
-2. Create a virtual environment and activate it.
-3. Install dependencies using pip install -r requirements.txt
-4. Copy .env.example to .env and add your bot token.
-5. Run python main.py
+## Local Setup
+1. Clone the repository
+2. Create a virtual environment and install dependencies:
+   pip install -r requirements.txt
+3. Copy .env.example to .env and fill in your tokens.
+4. Run the bot:
+   python main.py
 
-Deployment Guide
-Deploy easily on Render or Koyeb using a background worker service running Python 3.11.
+## Cloud Deployment
+You can deploy this bot for free on Render or Koyeb using a standard Python web service or background worker.
